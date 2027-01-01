@@ -34,13 +34,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@companion-module/base@npm:^2.2.2":
-  version: 2.2.2
-  resolution: "@companion-module/base@npm:2.2.2"
+"@companion-module/base@npm:^2.3.0":
+  version: 2.3.0
+  resolution: "@companion-module/base@npm:2.3.0"
   dependencies:
-    colord: "npm:^2.10.0"
+    colord: "npm:^2.14.1"
     zod: "npm:^4.6.7"
-  checksum: 10c0/b4817166bb27d1c5f83c4d1eff1027910eef64a04466bfe4f1ee1b2e7cef9fcd8bf482b6a3c974b28f5f065036df6cb5e40cc59b7b5657cac30e7132e30d0880
+  checksum: 10c0/bb95cb7ce6d79d0627e9667dc62f27bf7923de3004e10ac37eb91d0f143c45c3c74947bf59c05a58ded346191cb276b74305299031c17b8183d197bac11f994f
   languageName: node
   linkType: hard
 
@@ -1027,10 +1027,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"colord@npm:^2.10.0":
-  version: 2.13.0
-  resolution: "colord@npm:2.13.0"
-  checksum: 10c0/6071135a8bcc7d5f44ec82edf3a4f10d738a63f6ffbbe8bf9cf19043ae703843db4e50dfffe4a1d7d9d898c01aa5aacb0fc427eb1a50d73b29f0e0736638c856
+"colord@npm:^2.14.1":
+  version: 2.14.1
+  resolution: "colord@npm:2.14.1"
+  checksum: 10c0/3c6f000932dbe06dbe0c08d331802db8f69a04a4d9dd488a643f3880d0344e3a675a9c6b294fe1b8a6752c3dc85998d7084fea9b13c64be385764552710c5ce3
   languageName: node
   linkType: hard
 
@@ -1513,7 +1513,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "haivision-makito-x4-decoder@workspace:."
   dependencies:
-    "@companion-module/base": "npm:^2.2.2"
+    "@companion-module/base": "npm:^2.3.0"
     "@companion-module/tools": "npm:^3.2.2"
     eslint: "npm:^10.17.0"
     jimp: "npm:^1.7.0"
